@@ -4,6 +4,9 @@
 
 ## 🧩 Meeting 1 (2025-09-30)
 
+**Attendees:**  
+Mandeep Singh, Yazan Al Lahham, Nabil Khan, Michael Santella, Giuseppe Ippolito, Juliano Di Michele, Karim Mellouk  
+
 **Time:** 7:30 PM – 9:30 PM  
 **Location/Platform:** Discord  
 
@@ -38,6 +41,9 @@
 
 ## 🧩 Meeting 2 (2025-10-02)
 
+**Attendees:**  
+Mandeep Singh, Yazan Al Lahham, Nabil Khan, Michael Santella, Giuseppe Ippolito, Juliano Di Michele, Karim Mellouk  
+
 **Time:** 7:00 PM – 9:00 PM  
 **Location/Platform:** Discord  
 
@@ -67,6 +73,9 @@
 ---
 
 ## 🧩 Meeting 3 (2025-10-07)
+
+**Attendees:**  
+Mandeep Singh, Yazan Al Lahham, Nabil Khan, Michael Santella, Giuseppe Ippolito, Juliano Di Michele, Karim Mellouk  
 
 **Time:** 8:30 PM – 10:00 PM  
 **Location/Platform:** Discord  
