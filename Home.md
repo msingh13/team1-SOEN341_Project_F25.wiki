@@ -1,47 +1,9 @@
 # 🎓 Campus Events & Ticketing Web Application
 
 Welcome to the **Team 1 – SOEN 341 Project (Fall 2025)** Wiki!  
-This wiki documents our Agile development process, sprint progress, and technical details.
+
 
 ---
-
-## 🧠 Project Overview
-A **Campus Events & Ticketing Web Application** designed to help students discover, organize, and attend events on campus.
-
-### 🎯 Key Goals
-- Streamline **event discovery** and **ticket management** for students.  
-- Provide **organizers** with analytics dashboards and attendance tracking.  
-- Offer **administrators** tools for moderation and insight collection.  
-
-> **Example reference:** [CampusGroups](https://www.campusgroups.com)
-
----
-
-## 🚀 Core Features
-
-### 👩‍🎓 Student Experience
-- Browse events with filters (date, category, organization)  
-- Save events, claim tickets, and access QR codes for check-in  
-
-### 🧑‍💼 Organizer Experience
-- Create and manage events  
-- View analytics dashboards and export attendance reports  
-- Validate check-ins with QR codes  
-
-### 🛠️ Administrator Tools
-- Approve organizer accounts  
-- Moderate content and manage events  
-- Access global statistics and reports  
-
-### 🧩 Additional Feature (TBD)
-To be defined later during Sprint 3 or 4.
-
----
-
-## 📅 Agile Process
-- Methodology: **Scrum**
-- Total Sprints: **4 (≈3 weeks each)**  
-
 📂 **Wiki Sections:**
 - [Sprint 1 Minutes](Sprint-1-Minutes)
 - [Sprint 2 Minutes](Sprint-2-Minutes)
@@ -70,13 +32,7 @@ To be defined later during Sprint 3 or 4.
 | Juliano Di Michele | 40282584 | [@JulianoDiMichele](https://github.com/JulianoDiMichele) |
 | Karim Mellouk | 40315111 | [@KarimDsama](https://github.com/KarimDsama) |
 
----
 
-## 📘 References & Documentation 
-- **Reference Platform:** [CampusGroups](https://www.campusgroups.com)  
-- **Docs Folder:** `/docs` for logs, minutes, and specifications  
-
----
 
 ## 🧭 Quick Links
 | Section | Page |
