@@ -21,8 +21,7 @@ Mandeep Singh, Yazan Al Lahham, Nabil Khan, Michael Santella, Giuseppe Ippolito,
   - **Frontend:** React project runs successfully with `npm run dev`.  
   - **Backend:** Node.js/Express server connected to PostgreSQL.  
   - **Database:** schema and migration folders prepared under `/server/db`.  
-- Verified `.env` file configuration and local connection to Postgres.  
-- Reconfirmed branch naming convention: `feature/<member>-<task>`.  
+- Verified `.env` file configuration and local connection to Postgres.   
 - Agreed that CI/CD setup with empty tests will be completed before Sprint 3.  
 
 ### Decisions
@@ -86,16 +85,15 @@ Mandeep Singh, Yazan Al Lahham, Nabil Khan, Michael Santella, Giuseppe Ippolito,
 - Prepare for Sprint 3 transition  
 
 ### Discussion Notes
-- Discussed difficulties connecting frontend to backend APIs (CORS, local ports).  
+- Discussed difficulties connecting frontend to backend APIs.  
 - Reviewed proper procedure for creating, linking, and closing GitHub Issues.  
-- Explained PR workflow and review requirements.  
-- Confirmed that automated tests will be developed in Sprint 3.  
-- Briefly planned next Sprint focus (Organizer features).  
+- Explained PR workflow and review requirements.   
+- Briefly planned next Sprint focus (Organizer & Admin features).  
 
 ### Decisions
 - All members understand GitHub PR workflow and issue tracking.  
-- Branch protection rules verified for `main` and `dev`.  
-- Testing setup postponed to Sprint 3 as planned.  
+- Branch protection rules verified for  `dev`.  
+
 
 ### Action Items
 | Task | Assigned To | Deadline |
