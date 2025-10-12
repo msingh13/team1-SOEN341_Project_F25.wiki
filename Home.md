@@ -42,13 +42,6 @@ To be defined later during Sprint 3 or 4.
 - Methodology: **Scrum**
 - Total Sprints: **4 (≈3 weeks each)**  
 
-### 🧾 Sprint 1 Deliverables
-- ✅ Repository setup & initialization  
-- ✅ README with project details  
-- ✅ User stories (US-##) & tasks (Task-##) via GitHub Issues  
-- ✅ Meeting minutes in `/docs/meetings`  
-- ✅ Contribution logs in `/docs/logs`  
-
 📂 **Wiki Sections:**
 - [Sprint 1 Minutes](Sprint-1-Minutes)
 - [Sprint 2 Minutes](Sprint-2-Minutes)
@@ -79,8 +72,7 @@ To be defined later during Sprint 3 or 4.
 
 ---
 
-## 📘 References & Documentation
-- **Design Mockups:** Wireframes → Mid-fidelity prototypes  
+## 📘 References & Documentation 
 - **Reference Platform:** [CampusGroups](https://www.campusgroups.com)  
 - **Docs Folder:** `/docs` for logs, minutes, and specifications  
 
@@ -93,10 +85,9 @@ To be defined later during Sprint 3 or 4.
 | 🕓 Sprint 1 Minutes | [Sprint-1-Minutes](Sprint-1-Minutes) |
 | 🧭 Sprint 2 Minutes | [Sprint-2-Minutes](Sprint-2-Minutes) |
 | 💻 GitHub Repository | [View Repo](https://github.com/msingh13/team1-SOEN341_Project_F25) |
-| 📊 Project Board | [View Board](https://github.com/msingh13/team1-SOEN341_Project_F25/projects) |
 | 🧠 Issues | [View Issues](https://github.com/msingh13/team1-SOEN341_Project_F25/issues) |
 
 ---
 
-⭐ *Last updated: October 2025*  
+ *Last updated: October 2025*  
 Maintained by **Team 1 – SOEN341 F25**
