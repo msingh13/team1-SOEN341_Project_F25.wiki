@@ -7,6 +7,8 @@ Welcome to the **Team 1 – SOEN 341 Project (Fall 2025)** Wiki!
 📂 **Wiki Sections:**
 - [Sprint 1 Minutes](Sprint-1-Minutes)
 - [Sprint 2 Minutes](Sprint-2-Minutes)
+- [Sprint 3 Minutes](Sprint-3-Minutes)
+
 
 ---
 
