@@ -1,4 +1,4 @@
-
+![alt](url)
 ```text
 ┌──────────────────────────┐
 │       Frontend (React)   │
@@ -29,4 +29,6 @@
 │ GitHub Actions Pipeline  │
 │ Build • Test • Deploy    │
 └──────────────────────────┘
-<img width="296" height="401" alt="Screenshot 2025-11-03 at 9 42 35 PM" src="https://github.com/user-attachments/assets/be2d33ed-be98-400c-bb46-51382f916a9f" />
+![
+<img width="296" height="401" alt="Screenshot 2025-11-03 at 9 42 35 PM" src="https://github.com/user-attachments/assets/9bf0a244-61f7-4a34-8fc0-8d017ddff505" />
+alt](url)
