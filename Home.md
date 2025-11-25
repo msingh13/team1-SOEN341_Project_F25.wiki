@@ -45,6 +45,8 @@ Welcome to the **Team 1 – SOEN 341 Project (Fall 2025)** Wiki!
 | 🏠 Home | [Home](Home) |
 | 🕓 Sprint 1 Minutes | [Sprint-1-Minutes](Sprint-1-Minutes) |
 | 🧭 Sprint 2 Minutes | [Sprint-2-Minutes](Sprint-2-Minutes) |
+| 🕓 Sprint 3 Minutes | [Sprint-3-Minutes](Sprint-3-Minutes) |
+| 🧭 Sprint 4 Minutes | [Sprint-4-Minutes](Sprint-4-Minutes) |
 | 💻 GitHub Repository | [View Repo](https://github.com/msingh13/team1-SOEN341_Project_F25) |
 | 🧠 Issues | [View Issues](https://github.com/msingh13/team1-SOEN341_Project_F25/issues) |
 
